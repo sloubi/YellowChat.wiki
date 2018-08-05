@@ -3,8 +3,8 @@
 - [x] login
 - [x] handle empty message
 - [x] keep chat somewhere
-- [ ] session store in prod for express-session
-- [ ] passport
+- [x] session store in prod for express-session
+- [x] passport
 
 
 # Future
