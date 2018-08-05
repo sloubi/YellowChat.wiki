@@ -1,8 +1,8 @@
 # v0.2.0
 
-- [ ] login
+- [x] login
 - [ ] handle empty message
-- [ ] keep chat somewhere (session)
+- [x] keep chat somewhere
 
 # v0.3.0
 - [ ] register form
