@@ -1,14 +1,14 @@
 # v0.2.0
 
 - [x] login
-- [ ] handle empty message
+- [x] handle empty message
 - [x] keep chat somewhere
+- [ ] session store in prod for express-session
+- [ ] passport
 
-# v0.3.0
-- [ ] register form
-- [ ] disconnect message
 
 # Future
+- [ ] register form
 - [ ] css
 - [ ] change <title> when new message
 - [ ] show message time
