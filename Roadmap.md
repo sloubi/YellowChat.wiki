@@ -1,11 +1,6 @@
-# v0.2.0
-
-- [x] login
-- [x] handle empty message
-- [x] keep chat somewhere
-- [x] session store in prod for express-session
-- [x] passport
-
+# next build
+- [ ] css
+- [ ] show message time
 
 # Future
 - [ ] register form
@@ -20,3 +15,5 @@
 - [ ] sound when new message
 - [ ] browser notification when new message
 - [ ] options: title, sound and notification
+- [ ] install script
+- [ ] french translation
