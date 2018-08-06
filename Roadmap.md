@@ -1,12 +1,12 @@
 # next build
-- [ ] css
+- [ ] css + footer
 - [ ] show message time
+- [ ] change <title> when new message
+- [ ] <title> in config
 
 # Future
 - [ ] register form
-- [ ] css
-- [ ] change <title> when new message
-- [ ] show message time
+- [ ] detect url and convert it to link
 - [ ] group messages when there are close
 - [ ] smiley
 - [ ] wizz
