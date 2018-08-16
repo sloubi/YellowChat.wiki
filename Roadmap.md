@@ -17,3 +17,6 @@
 - [ ] options: title, sound and notification
 - [ ] install script
 - [ ] french translation
+- [ ] limit number of printed messages
+- [ ] button to download all conversation in .txt
+
